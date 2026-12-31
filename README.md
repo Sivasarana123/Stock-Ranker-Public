@@ -10,17 +10,13 @@ This is a research tool. It does not place trades or connect to a broker.
 
 ## Screenshots
 
-![Buy list](screenshots/1.png)
+![Buy list](images/1.png)
 
 *One ranked list. Top = strongest buy research candidates, bottom = weakest names.*
 
-![Stock detail](screenshots/2.png)
+![Stock detail](images/2.png)
 
 *Clicking a stock shows the full score breakdown, penalties, stop price, and actual dollar risk.*
-
-![Snapshot grading](images/1.png)
-
-*Weekly snapshots are frozen, then graded later against SPY.*
 
 ## What it does
 
