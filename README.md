@@ -18,7 +18,7 @@ This is a research tool. It does not place trades or connect to a broker.
 
 *Clicking a stock shows the full score breakdown, penalties, stop price, and actual dollar risk.*
 
-![Snapshot grading](images/Screenshot2026-12-30192324.png)
+![Snapshot grading](images/1.png)
 
 *Weekly snapshots are frozen, then graded later against SPY.*
 
