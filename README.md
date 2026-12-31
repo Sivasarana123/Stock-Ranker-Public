@@ -10,11 +10,11 @@ This is a research tool. It does not place trades or connect to a broker.
 
 ## Screenshots
 
-![Buy list](screenshots/buy-list.png)
+![Buy list](screenshots/1.png)
 
 *One ranked list. Top = strongest buy research candidates, bottom = weakest names.*
 
-![Stock detail](screenshots/stock-detail.png)
+![Stock detail](screenshots/2.png)
 
 *Clicking a stock shows the full score breakdown, penalties, stop price, and actual dollar risk.*
 
